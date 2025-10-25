@@ -1,0 +1,364 @@
+/* ==================== INCLUSIVETECH UTILITIES ==================== */
+
+/* === COLORS === */
+.bgc-red-primary { background-color: #c41e3a; }
+.bgc-red-dark { background-color: #a01729; }
+.bgc-blue-primary { background-color: #3b9dd8; }
+.bgc-blue-light { background-color: #5eb3e4; }
+.bgc-orange { background-color: #f39c12; }
+.bgc-teal { background-color: #16a085; }
+.bgc-pink { background-color: #e91e63; }
+.bgc-navy { background-color: #003d6b; }
+.bgc-gray-light { background-color: #f5f5f5; }
+.bgc-white { background-color: #ffffff; }
+
+.c-red { color: #c41e3a; }
+.c-blue { color: #3b9dd8; }
+.c-orange { color: #f39c12; }
+.c-teal { color: #16a085; }
+.c-navy { color: #003d6b; }
+.c-gray { color: #6b7280; }
+.c-white { color: #ffffff; }
+
+/* === GRADIENTS === */
+.gradient-red {
+    background: linear-gradient(135deg, #c41e3a 0%, #a01729 100%);
+}
+.gradient-blue {
+    background: linear-gradient(135deg, #3b9dd8 0%, #5eb3e4 100%);
+}
+.gradient-red-wave {
+    background: linear-gradient(180deg, #c41e3a 0%, #a01729 100%);
+}
+
+/* === BORDERS === */
+.bdr-red { border: 2px solid #c41e3a; }
+.bdr-blue { border: 2px solid #3b9dd8; }
+.bdr-orange { border: 2px solid #f39c12; }
+
+/* === SHADOWS === */
+.shadow-red { box-shadow: 0 4px 20px rgba(196, 30, 58, 0.3); }
+.shadow-blue { box-shadow: 0 4px 20px rgba(59, 157, 216, 0.3); }
+.shadow-soft { box-shadow: 0 2px 15px rgba(0,0,0,0.1); }
+.shadow-medium { box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+.shadow-strong { box-shadow: 0 8px 30px rgba(0,0,0,0.2); }
+
+/* === ANIMATIONS === */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes rotateIn {
+    from {
+        opacity: 0;
+        transform: rotate(-180deg) scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: rotate(0deg) scale(1);
+    }
+}
+
+.animate-slideInLeft { animation: slideInLeft 0.8s ease-out; }
+.animate-slideInRight { animation: slideInRight 0.8s ease-out; }
+.animate-fadeInUp { animation: fadeInUp 0.8s ease-out; }
+.animate-fadeInScale { animation: fadeInScale 0.8s ease-out; }
+.animate-pulse { animation: pulse 2s ease-in-out infinite; }
+.animate-float { animation: float 3s ease-in-out infinite; }
+.animate-rotateIn { animation: rotateIn 0.8s ease-out; }
+
+/* === HOVER EFFECTS === */
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.hover-glow-red:hover {
+    box-shadow: 0 0 25px rgba(196, 30, 58, 0.5);
+}
+
+.hover-glow-blue:hover {
+    box-shadow: 0 0 25px rgba(59, 157, 216, 0.5);
+}
+
+.hover-brighten:hover {
+    filter: brightness(1.1);
+}
+
+/* === BUTTONS === */
+.btn-inclusive {
+    padding: 12px 35px;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+.btn-inclusive.primary {
+    background: #3b9dd8;
+    color: white;
+}
+
+.btn-inclusive.primary:hover {
+    background: #2a8bc4;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(59, 157, 216, 0.4);
+}
+
+.btn-inclusive.secondary {
+    background: transparent;
+    border: 2px solid #c41e3a;
+    color: #c41e3a;
+}
+
+.btn-inclusive.secondary:hover {
+    background: #c41e3a;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn-inclusive.outline-white {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-inclusive.outline-white:hover {
+    background: white;
+    color: #c41e3a;
+}
+
+/* === BADGES === */
+.inclusive-badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.inclusive-badge.red { background: #c41e3a; color: white; }
+.inclusive-badge.blue { background: #3b9dd8; color: white; }
+.inclusive-badge.orange { background: #f39c12; color: white; }
+.inclusive-badge.teal { background: #16a085; color: white; }
+.inclusive-badge.pink { background: #e91e63; color: white; }
+
+/* === CARDS === */
+.inclusive-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.inclusive-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+/* === ICON CIRCLES === */
+.icon-circle-inclusive {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin: 0 auto 20px;
+}
+
+.icon-circle-inclusive.red { background: #c41e3a; color: white; }
+.icon-circle-inclusive.blue { background: #3b9dd8; color: white; }
+.icon-circle-inclusive.orange { background: #f39c12; color: white; }
+.icon-circle-inclusive.teal { background: #16a085; color: white; }
+.icon-circle-inclusive.pink { background: #e91e63; color: white; }
+
+/* === DIVIDERS === */
+.inclusive-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #c41e3a, #3b9dd8);
+    margin: 25px auto;
+    border-radius: 2px;
+}
+
+/* === GRID LAYOUTS === */
+.grid-2-cols {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.grid-3-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.grid-4-cols {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.grid-5-cols {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+    .grid-5-cols { grid-template-columns: repeat(3, 1fr); }
+    .grid-4-cols { grid-template-columns: repeat(2, 1fr); }
+    .grid-3-cols { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+    .grid-5-cols,
+    .grid-4-cols,
+    .grid-3-cols,
+    .grid-2-cols {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* === TEXT EFFECTS === */
+.text-gradient-red {
+    background: linear-gradient(135deg, #c41e3a, #e91e63);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.text-gradient-blue {
+    background: linear-gradient(135deg, #3b9dd8, #5eb3e4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* === SECTION SPACING === */
+.section-padding {
+    padding: 80px 20px;
+}
+
+.section-padding-large {
+    padding: 100px 20px;
+}
+
+.section-padding-small {
+    padding: 60px 20px;
+}
+
+/* === CONTAINER === */
+.inclusive-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* === POSITION HELPERS === */
+.pos-relative { position: relative; }
+.pos-absolute { position: absolute; }
+.z-1 { z-index: 1; }
+.z-10 { z-index: 10; }
+.z-100 { z-index: 100; }
+.z-999 { z-index: 999; }
+
+/* === CHECKMARK ICON === */
+.checkmark-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #3b9dd8;
+    color: white;
+    font-size: 16px;
+    margin-right: 15px;
+}
+
+/* === WAVE PATTERN === */
+.wave-pattern {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: white;
+    clip-path: ellipse(70% 100% at 100% 50%);
+    z-index: 1;
+}
+
+/* === DECORATIVE DOTS === */
+.decorative-dots {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.3) 2px, transparent 2px);
+    background-size: 20px 20px;
+}

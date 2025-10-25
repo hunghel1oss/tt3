@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Colors */
+    --do-chinh: #d32f2f;
+    --xanh-navy: #1a237e;
+    --xanh-dam: #0d47a1;
+    --den: #000000;
+    --vang: #ffd700;
+    --trang: #ffffff;
+    --xam-nhat: #f5f5f5;
+    --xam: #757575;
+    --xam-dam: #424242;
+    
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    --space-xxl: 4rem;
+    
+    /* Typography */
+    --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --font-heading: 'Arial', sans-serif;
+    
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 8px rgba(0,0,0,0.15);
+    --shadow-lg: 0 8px 16px rgba(0,0,0,0.2);
+    --shadow-xl: 0 12px 24px rgba(0,0,0,0.25);
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+}
+
+body {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--xam-dam);
+    background-color: var(--trang);
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition-normal);
+}
+
+ul, ol {
+    list-style: none;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: var(--transition-normal);
+}
+
+/* ==================== CONTAINER ==================== */
+.german-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+}
+
+.german-container-wide {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--space-md);
+}
+
+.german-container-full {
+    width: 100%;
+    padding: 0 var(--space-md);
+}
+
+/* ==================== GRID SYSTEM ==================== */
+.german-grid {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.german-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.german-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.german-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.german-grid-auto {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ==================== FLEX UTILITIES ==================== */
+.german-flex {
+    display: flex;
+}
+
+.german-flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.german-flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.german-flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.german-flex-wrap {
+    flex-wrap: wrap;
+}
+
+.german-gap-sm { gap: var(--space-sm); }
+.german-gap-md { gap: var(--space-md); }
+.german-gap-lg { gap: var(--space-lg); }
+
+/* ==================== SPACING UTILITIES ==================== */
+.german-mt-sm { margin-top: var(--space-sm); }
+.german-mt-md { margin-top: var(--space-md); }
+.german-mt-lg { margin-top: var(--space-lg); }
+.german-mt-xl { margin-top: var(--space-xl); }
+
+.german-mb-sm { margin-bottom: var(--space-sm); }
+.german-mb-md { margin-bottom: var(--space-md); }
+.german-mb-lg { margin-bottom: var(--space-lg); }
+.german-mb-xl { margin-bottom: var(--space-xl); }
+
+.german-pt-sm { padding-top: var(--space-sm); }
+.german-pt-md { padding-top: var(--space-md); }
+.german-pt-lg { padding-top: var(--space-lg); }
+.german-pt-xl { padding-top: var(--space-xl); }
+
+.german-pb-sm { padding-bottom: var(--space-sm); }
+.german-pb-md { padding-bottom: var(--space-md); }
+.german-pb-lg { padding-bottom: var(--space-lg); }
+.german-pb-xl { padding-bottom: var(--space-xl); }
+
+/* ==================== TEXT UTILITIES ==================== */
+.german-text-center { text-align: center; }
+.german-text-left { text-align: left; }
+.german-text-right { text-align: right; }
+
+.german-text-bold { font-weight: 700; }
+.german-text-semibold { font-weight: 600; }
+.german-text-normal { font-weight: 400; }
+
+.german-text-uppercase { text-transform: uppercase; }
+.german-text-capitalize { text-transform: capitalize; }
+
+.german-text-sm { font-size: 0.875rem; }
+.german-text-md { font-size: 1rem; }
+.german-text-lg { font-size: 1.25rem; }
+.german-text-xl { font-size: 1.5rem; }
+
+/* ==================== COLOR UTILITIES ==================== */
+.german-bg-do { background-color: var(--do-chinh); }
+.german-bg-xanh { background-color: var(--xanh-navy); }
+.german-bg-trang { background-color: var(--trang); }
+.german-bg-xam { background-color: var(--xam-nhat); }
+
+.german-text-do { color: var(--do-chinh); }
+.german-text-xanh { color: var(--xanh-navy); }
+.german-text-trang { color: var(--trang); }
+.german-text-xam { color: var(--xam); }
+
+/* ==================== BUTTON UTILITIES ==================== */
+.german-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition-normal);
+    border: 2px solid transparent;
+}
+
+.german-btn-primary {
+    background-color: var(--do-chinh);
+    color: var(--trang);
+}
+
+.german-btn-primary:hover {
+    background-color: #b71c1c;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.german-btn-secondary {
+    background-color: var(--xanh-navy);
+    color: var(--trang);
+}
+
+.german-btn-secondary:hover {
+    background-color: #0d47a1;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.german-btn-outline {
+    background-color: transparent;
+    color: var(--do-chinh);
+    border: 2px solid var(--do-chinh);
+}
+
+.german-btn-outline:hover {
+    background-color: var(--do-chinh);
+    color: var(--trang);
+}
+
+/* ==================== CARD UTILITIES ==================== */
+.german-card {
+    background-color: var(--trang);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+    transition: var(--transition-normal);
+}
+
+.german-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+}
+
+.german-card-header {
+    padding: var(--space-md);
+    border-bottom: 1px solid var(--xam-nhat);
+}
+
+.german-card-body {
+    padding: var(--space-md);
+}
+
+.german-card-footer {
+    padding: var(--space-md);
+    border-top: 1px solid var(--xam-nhat);
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Animation Classes */
+.german-animate-fadeIn {
+    animation: fadeIn 0.8s ease-out;
+}
+
+.german-animate-fadeInUp {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.german-animate-fadeInDown {
+    animation: fadeInDown 0.8s ease-out;
+}
+
+.german-animate-fadeInLeft {
+    animation: fadeInLeft 0.8s ease-out;
+}
+
+.german-animate-fadeInRight {
+    animation: fadeInRight 0.8s ease-out;
+}
+
+.german-animate-scaleIn {
+    animation: scaleIn 0.8s ease-out;
+}
+
+.german-animate-bounce {
+    animation: bounce 2s infinite;
+}
+
+/* ==================== RESPONSIVE UTILITIES ==================== */
+@media (max-width: 1024px) {
+    .german-grid-2,
+    .german-grid-3,
+    .german-grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .german-container {
+        padding: 0 var(--space-sm);
+    }
+}
+
+@media (max-width: 768px) {
+    .german-grid-2,
+    .german-grid-3,
+    .german-grid-4 {
+        grid-template-columns: 1fr;
+    }
+    
+    .german-flex-between {
+        flex-direction: column;
+        gap: var(--space-md);
+    }
+    
+    .german-btn {
+        width: 100%;
+    }
+}
+
+/* ==================== OVERLAY ==================== */
+.german-overlay {
+    position: relative;
+}
+
+.german-overlay::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+    z-index: 1;
+}
+
+.german-overlay > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* ==================== BADGE ==================== */
+.german-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 20px;
+    background-color: var(--do-chinh);
+    color: var(--trang);
+}
+
+.german-badge-xanh {
+    background-color: var(--xanh-navy);
+}
+
+.german-badge-vang {
+    background-color: var(--vang);
+    color: var(--den);
+}
+
+/* ==================== DIVIDER ==================== */
+.german-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, var(--do-chinh), var(--vang));
+    margin: var(--space-md) auto;
+    border-radius: 2px;
+}
+
+.german-divider-full {
+    width: 100%;
+    height: 1px;
+    background-color: var(--xam-nhat);
+    margin: var(--space-lg) 0;
+}

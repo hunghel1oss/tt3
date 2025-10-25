@@ -1,0 +1,802 @@
+/* === GLOBAL === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2c3e50;
+    overflow-x: hidden;
+}
+
+/* ==================== HEADER ==================== */
+.ctech-topbar {
+    background: #00a651;
+    padding: 10px 0;
+}
+
+.ctech-topbar-content {
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.ctech-search-input {
+    padding: 8px 40px 8px 15px;
+    width: 250px;
+}
+
+.ctech-search-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #00a651;
+    cursor: pointer;
+}
+
+.ctech-header {
+    background: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.ctech-header-content {
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.ctech-logo img {
+    height: 60px;
+}
+
+.ctech-nav {
+    display: flex;
+    gap: 5px;
+}
+
+.ctech-nav-item {
+    padding: 12px 20px;
+    color: #2c3e50;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.ctech-nav-item:hover {
+    background: #00a651;
+    color: white;
+}
+
+/* ==================== BANNER K15 ==================== */
+
+.ctech-banner-k15::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255,255,255,0.05) 10px, rgba(255,255,255,0.05) 20px);
+    pointer-events: none;
+}
+
+.ctech-banner-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.ctech-banner-left h1 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.ctech-banner-left .welcome-text {
+    background: #ff1493;
+    color: white;
+    padding: 8px 20px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.ctech-banner-left .k15-text {
+    font-size: 72px;
+    font-weight: 700;
+    color: #ffd700;
+    margin-bottom: 20px;
+}
+
+.ctech-banner-left .dream-text {
+    font-size: 36px;
+    font-style: italic;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.ctech-banner-left .ctech-text {
+    font-size: 56px;
+    font-weight: 700;
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.ctech-banner-left .subtitle {
+    background: white;
+    color: #2c3e50;
+    padding: 8px 20px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.ctech-btn-register {
+    background: #ffd700;
+    color: #2c3e50;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(255,215,0,0.4);
+}
+
+.ctech-btn-register:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255,215,0,0.6);
+}
+
+.ctech-contact-info {
+    margin-top: 30px;
+}
+
+.ctech-contact-item {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ctech-banner-right {
+    position: relative;
+}
+
+.ctech-banner-image {
+    width: 100%;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* ==================== COUNTDOWN SECTION ==================== */
+.ctech-countdown-section {
+    background: #00a651;
+    padding: 60px 20px;
+}
+
+.ctech-countdown-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.ctech-countdown-date {
+    font-size: 24px;
+    color: #ffd700;
+    margin-bottom: 40px;
+}
+.ctech-countdown-unit {
+    background: white;
+    padding: 20px 30px;
+    min-width: 100px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.ctech-countdown-number {
+    color: #00a651;
+    line-height: 1;
+}
+
+.ctech-countdown-label {
+    color: #666;
+}
+
+.ctech-countdown-separator {
+    font-size: 56px;
+    color: white;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+}
+
+.ctech-group-image {
+    max-width: 500px;
+    margin: 40px auto 0;
+}
+
+/* ==================== WHY CHOOSE CTECH ==================== */
+.ctech-why-section {
+    padding: 80px 20px;
+    background: #f5f5f5;
+}
+
+.ctech-support-chat {
+    background: white;
+    padding: 15px 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ctech-support-icon {
+    background: #ffd700;
+}
+
+.ctech-why-title {
+    font-size: 42px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.ctech-why-title .highlight {
+    color: #00a651;
+}
+
+.ctech-why-content {
+    margin: 0 auto;
+    grid-template-columns: 1fr 1fr;
+}
+
+.ctech-images-grid {
+    grid-template-columns: 1fr 1fr;
+    border: 3px dashed #00a651;
+    padding: 30px;
+}
+
+.ctech-image-item {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ctech-image-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.ctech-reasons-list {
+    list-style: none;
+}
+
+.ctech-reason-icon {
+    background: #00a651;
+}
+
+.ctech-reason-icon.yellow {
+    background: #ffd700;
+}
+
+.ctech-reason-text {
+    color: #2c3e50;
+}
+
+.ctech-reason-text strong {
+    color: #00a651;
+}
+
+.ctech-btn-consult {
+    background: #ffd700;
+    color: #2c3e50;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 30px;
+}
+
+/* ==================== SCHOLARSHIP STATS ==================== */
+.ctech-stats-section {
+    background: white;
+    padding: 60px 20px;
+}
+
+.ctech-stats-grid {
+    margin: 0 auto;
+    grid-template-columns: 1fr 1fr;
+}
+
+.ctech-stat-item {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ctech-stat-number {
+    color: #ffd700;
+}
+
+.ctech-stat-label {
+    color: #00a651;
+}
+
+.ctech-scholarship-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #00a651;
+    margin-top: 60px;
+}
+
+/* ==================== SCHOLARSHIP CARDS ==================== */
+.ctech-scholarship-section {
+    padding: 60px 20px;
+    background: #f5f5f5;
+}
+
+.ctech-scholarship-grid {
+    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.ctech-scholarship-card {
+    background: white;
+    padding: 40px 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.ctech-scholarship-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.ctech-scholarship-amount {
+    color: #e74c3c;
+}
+
+.ctech-scholarship-subtitle {
+    color: #00a651;
+}
+
+.ctech-scholarship-partner {
+    color: #2c3e50;
+}
+
+.ctech-scholarship-value {
+    background: #00a651;
+    color: white;
+    padding: 15px 30px;
+}
+
+/* ==================== MAJORS SECTION ==================== */
+.ctech-majors-section {
+    padding: 80px 20px;
+    background: white;
+}
+
+.ctech-majors-desc {
+    margin: 0 auto 60px;
+    color: #666;
+}
+
+.ctech-majors-grid {
+    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.ctech-major-card {
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    height: 300px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.ctech-major-card:hover {
+    transform: scale(1.05);
+}
+
+.ctech-major-card.yellow {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+}
+
+.ctech-major-card.green {
+    background: linear-gradient(135deg, #00a651 0%, #7ed957 100%);
+}
+
+.ctech-major-card.light-green {
+    background: linear-gradient(135deg, #7ed957 0%, #a8e063 100%);
+}
+
+.ctech-major-card.orange {
+    background: linear-gradient(135deg, #ff8c00 0%, #ffa500 100%);
+}
+
+.ctech-major-card.cream {
+    background: linear-gradient(135deg, #fff8dc 0%, #ffe4b5 100%);
+}
+
+.ctech-major-overlay {
+    background: rgba(0,0,0,0.3);
+}
+
+.ctech-major-name {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* ==================== COMMITMENT SECTION ==================== */
+.ctech-commitment-section {
+    padding: 80px 20px;
+    background: #f5f5f5;
+}
+
+.ctech-commitment-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.ctech-commitment-content {
+    margin: 0 auto;
+    grid-template-columns: 1fr 1fr;
+}
+
+.ctech-commitment-image {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.ctech-commitment-image img {
+    width: 100%;
+    height: auto;
+}
+
+.ctech-commitment-number {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+    flex-shrink: 0;
+}
+
+.ctech-commitment-number.green {
+    background: #00a651;
+}
+
+.ctech-commitment-number.yellow {
+    background: #ffd700;
+    color: #2c3e50;
+}
+
+.ctech-commitment-text {
+    color: #2c3e50;
+}
+
+.ctech-commitment-text strong {
+    color: #00a651;
+}
+
+/* ==================== 5C STANDARD SECTION ==================== */
+.ctech-5c-section {
+    padding: 80px 20px;
+    background: white;
+}
+
+.ctech-5c-title .highlight {
+    color: #00a651;
+}
+
+.ctech-5c-grid {
+    margin: 0 auto;
+}
+
+.ctech-5c-number.green { color: #00a651; }
+.ctech-5c-number.light-green { color: #7ed957; }
+.ctech-5c-number.yellow { color: #ffd700; }
+
+.ctech-5c-subtitle {
+    color: #2c3e50;
+}
+
+.ctech-5c-images {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.ctech-5c-image {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.ctech-5c-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ==================== PARTNERS SECTION ==================== */
+.ctech-partners-section {
+    padding: 60px 20px;
+    background: #f5f5f5;
+}
+
+.ctech-partners-title {
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.ctech-partners-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    align-items: center;
+}
+
+.ctech-partner-logo {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.ctech-partner-logo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.ctech-partner-logo img {
+    max-width: 150px;
+    height: auto;
+}
+
+/* ==================== ADMISSION STEPS ==================== */
+.ctech-steps-section {
+    padding: 80px 20px;
+    background: white;
+}
+
+.ctech-steps-grid {
+    max-width: 1000px;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.ctech-step-item {
+    padding: 40px 30px;
+    background: #f5f5f5;
+    transition: all 0.3s;
+}
+
+.ctech-step-item:hover {
+    background: #00a651;
+    color: white;
+    transform: translateY(-10px);
+}
+
+.ctech-step-number {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 auto 20px;
+    transition: all 0.3s;
+}
+
+.ctech-step-item:nth-child(1) .ctech-step-number {
+    background: #00a651;
+    color: white;
+}
+
+.ctech-step-item:nth-child(2) .ctech-step-number {
+    background: #ffd700;
+    color: #2c3e50;
+}
+
+.ctech-step-item:nth-child(3) .ctech-step-number {
+    background: #ff8c00;
+    color: white;
+}
+
+.ctech-step-item:hover .ctech-step-number {
+    background: white;
+    color: #00a651;
+}
+
+.ctech-step-name {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.ctech-btn-apply {
+    margin: 60px auto 0;
+    background: #ffd700;
+    color: #2c3e50;
+    padding: 18px 50px;
+    transition: all 0.3s;
+}
+
+.ctech-btn-apply:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(255,215,0,0.4);
+}
+
+/* ==================== FOOTER ==================== */
+.ctech-footer {
+    background: #00a651;
+    color: white;
+    padding: 60px 20px 30px;
+}
+
+.ctech-footer-content {
+    margin: 0 auto;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+
+.ctech-footer-logo img {
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.ctech-footer-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.ctech-footer-text strong {
+    color: #ffd700;
+}
+
+.ctech-footer-links {
+    list-style: none;
+}
+
+.ctech-footer-links li {
+    margin-bottom: 10px;
+}
+
+.ctech-footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.ctech-footer-links a:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+.ctech-footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.ctech-btn-footer-register {
+    background: #ffd700;
+    color: #2c3e50;
+    padding: 15px 40px;
+}
+
+.ctech-social-icons {
+    margin: 20px 0;
+}
+
+.ctech-social-icon {
+    background: white;
+    color: #00a651;
+    transition: all 0.3s;
+}
+
+.ctech-social-icon:hover {
+    background: #ffd700;
+    transform: translateY(-3px);
+}
+
+.ctech-help-button {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #ffd700;
+    color: #2c3e50;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(255,215,0,0.4);
+    transition: all 0.3s;
+    z-index: 999;
+}
+
+.ctech-help-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(255,215,0,0.6);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+    .ctech-banner-content,
+    .ctech-why-content,
+    .ctech-commitment-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .ctech-scholarship-grid,
+    .ctech-majors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ctech-footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .ctech-topbar-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .ctech-nav {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .ctech-countdown-timer {
+        flex-wrap: wrap;
+    }
+    
+    .ctech-scholarship-grid,
+    .ctech-majors-grid,
+    .ctech-steps-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .ctech-5c-images {
+        grid-template-columns: 1fr;
+    }
+    
+    .ctech-partners-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ctech-footer-content {
+        grid-template-columns: 1fr;
+    }
+}

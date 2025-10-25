@@ -1,0 +1,1262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #374151;
+    background: #ffffff;
+}
+
+/* ==================== TOP BAR ==================== */
+.TopBar {
+    background: #f5f5f5;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.TopBar .apd-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.NgonNgu {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.NgonNgu span {
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.NgonNgu span:hover {
+    color: #c41e3a;
+}
+
+.MangXaHoi {
+    display: flex;
+    gap: 10px;
+}
+
+.MangXaHoi .Icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #1e5a9e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.MangXaHoi .Icon:hover {
+    background: #c41e3a;
+    transform: translateY(-2px);
+}
+
+.LienKetNgang {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.LienKetNgang .LienKet {
+    font-size: 13px;
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.3s;
+    white-space: nowrap;
+}
+
+.LienKetNgang .LienKet:hover {
+    color: #c41e3a;
+}
+
+.TimKiem {
+    cursor: pointer;
+    color: #c41e3a;
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+.TimKiem:hover {
+    transform: scale(1.1);
+}
+
+/* ==================== HEADER CHÍNH ==================== */
+.HeaderChinh.APD {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    padding: 15px 0;
+}
+
+.HeaderChinh.APD .apd-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.LogoVaTen {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.LogoVaTen img {
+    height: 60px;
+    width: auto;
+}
+
+.TenHocVien p {
+    font-size: 11px;
+    font-weight: 700;
+    color: #003d6b;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.TenHocVien p:first-child {
+    color: #c41e3a;
+}
+
+.MenuChinh {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.MenuChinh .LienKet {
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    text-decoration: none;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.MenuChinh .LienKet::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #c41e3a;
+    transition: width 0.3s;
+}
+
+.MenuChinh .LienKet:hover,
+.MenuChinh .LienKet.TrangChu {
+    color: #c41e3a;
+}
+
+.MenuChinh .LienKet:hover::after,
+.MenuChinh .LienKet.TrangChu::after {
+    width: 100%;
+}
+
+.TimKiemMenu {
+    cursor: pointer;
+    color: #c41e3a;
+    font-size: 20px;
+    transition: all 0.3s;
+}
+
+.TimKiemMenu:hover {
+    transform: scale(1.1);
+}
+
+/* ==================== BANNER CHÍNH ==================== */
+.BannerChinh.APD {
+    position: relative;
+    height: 500px;
+    background: linear-gradient(135deg, #003d6b 0%, #1e5a9e 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.BannerChinh.APD::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(255,255,255,0.05)" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,101.3C1248,85,1344,75,1392,69.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+    background-size: cover;
+    background-position: bottom;
+    opacity: 0.3;
+}
+
+.BannerChinh.APD img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+}
+
+.ThongTinBanner {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.ThongTinBanner p:first-child {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.ThongTinBanner h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    line-height: 1.2;
+}
+
+.ThongTinBanner .TiengAnh {
+    font-size: 24px;
+    font-weight: 300;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* ==================== KHỐI ĐÀO TẠO NHANH ==================== */
+.KhoiDaoTaoNhanh {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: -50px;
+    position: relative;
+    z-index: 100;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.TheDaoTao {
+    background: white;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.TheDaoTao::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #c41e3a, #1e5a9e);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+}
+
+.TheDaoTao:hover::before {
+    transform: scaleX(1);
+}
+
+.TheDaoTao:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.TheDaoTao .TieuDe {
+    font-size: 14px;
+    font-weight: 700;
+    color: #c41e3a;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.TheDaoTao .Loai {
+    font-size: 16px;
+    font-weight: 700;
+    color: #003d6b;
+    line-height: 1.3;
+}
+
+/* ==================== KHỐI KHOA VIỆN ĐĂNG KÝ ==================== */
+.KhoiKhoaVienDangKy {
+    padding: 60px 20px;
+    background: #f5f5f5;
+}
+
+.HinhAnhNgang {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.VienKhoa {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+    cursor: pointer;
+    min-height: 150px;
+}
+
+.VienKhoa:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.VienKhoa img {
+    max-width: 100%;
+    height: auto;
+    max-height: 80px;
+    object-fit: contain;
+}
+
+/* ==================== KHỐI TIN TỨC VÀ MENU PHỤ ==================== */
+.KhoiTinTucVaMenuPhu {
+    padding: 80px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.TieuDeChinh {
+    font-size: 14px;
+    font-weight: 700;
+    color: #c41e3a;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.TieuDePhu {
+    font-size: 32px;
+    font-weight: 700;
+    color: #003d6b;
+    margin-bottom: 40px;
+}
+
+.NoiDungTinTuc {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* === CAROUSEL TIN TỨC === */
+.CarouselTinTuc {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.TinBai {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+}
+
+.TinBai:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.TinBai img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.TinBai .TieuDeTin {
+    font-size: 16px;
+    font-weight: 700;
+    color: #003d6b;
+    padding: 20px 20px 10px;
+    line-height: 1.4;
+}
+
+.TinBai .NgayThang {
+    font-size: 13px;
+    color: #6b7280;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.TinBai .NgayThang::before {
+    content: '📅';
+}
+
+.TinBai .ChiTiet {
+    display: block;
+    padding: 15px 20px 20px;
+    color: #c41e3a;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.TinBai .ChiTiet:hover {
+    padding-left: 25px;
+}
+
+.NutChuyen {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid #c41e3a;
+    color: #c41e3a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-size: 18px;
+    font-weight: 700;
+    z-index: 10;
+}
+
+.NutChuyen:hover {
+    background: #c41e3a;
+    color: white;
+    transform: scale(1.1);
+}
+
+.NutChuyen.AnhTruoc {
+    top: 50%;
+    left: -20px;
+    transform: translateY(-50%);
+}
+
+.NutChuyen.AnhSau {
+    top: 50%;
+    right: -20px;
+    transform: translateY(-50%);
+}
+
+/* === MENU PHỤ === */
+.MenuPhu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.MucMenu {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+    cursor: pointer;
+    position: relative;
+}
+
+.MucMenu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.MucMenu img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.MucMenu .TieuDe {
+    padding: 15px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #003d6b;
+    text-align: center;
+    background: white;
+}
+
+/* ==================== KHỐI THÔNG BÁO ==================== */
+.KhoiThongBao {
+    margin-top: 60px;
+}
+
+.KhoiThongBao .TieuDePhu {
+    margin-bottom: 30px;
+}
+
+.DanhSachThongBao {
+    list-style: none;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.DanhSachThongBao li {
+    padding: 20px 25px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.DanhSachThongBao li:last-child {
+    border-bottom: none;
+}
+
+.DanhSachThongBao li:hover {
+    background: #f5f5f5;
+    padding-left: 30px;
+}
+
+.DanhSachThongBao li::before {
+    content: '📌';
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+.DanhSachThongBao li p {
+    flex: 1;
+    font-size: 14px;
+    color: #374151;
+    font-weight: 600;
+}
+
+.DanhSachThongBao .Ngay {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 5px 15px;
+    background: #f5f5f5;
+    border-radius: 5px;
+}
+
+/* ==================== RESPONSIVE TOP BAR & HEADER ==================== */
+@media (max-width: 1024px) {
+    .MenuChinh {
+        display: none;
+    }
+    
+    .KhoiDaoTaoNhanh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .HinhAnhNgang {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .TopBar .apd-container {
+        justify-content: center;
+    }
+    
+    .LienKetNgang {
+        display: none;
+    }
+    
+    .HeaderChinh.APD .apd-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .ThongTinBanner h1 {
+        font-size: 32px;
+    }
+    
+    .ThongTinBanner .TiengAnh {
+        font-size: 18px;
+    }
+    
+    .KhoiDaoTaoNhanh {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .HinhAnhNgang {
+        grid-template-columns: 1fr;
+    }
+    
+    .NoiDungTinTuc {
+        grid-template-columns: 1fr;
+    }
+    
+    .CarouselTinTuc {
+        grid-template-columns: 1fr;
+    }
+    
+    .DanhSachThongBao li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+/* ==================== KHỐI HOẠT ĐỘNG NỔI BẬT ==================== */
+.KhoiHoatDongNoiBat {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #c41e3a 0%, #1e5a9e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.KhoiHoatDongNoiBat::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+}
+
+.KhoiHoatDongNoiBat::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -5%;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.05);
+}
+
+.KhoiHoatDongNoiBat .apd-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+.KhoiHoatDongNoiBat .TieuDeChinh {
+    color: white;
+    text-align: center;
+}
+
+.KhoiHoatDongNoiBat .TieuDePhu {
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.DanhSachHoatDong {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.TheHoatDong {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.TheHoatDong:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+.TheHoatDong img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.TheHoatDong:hover img {
+    transform: scale(1.05);
+}
+
+.TheHoatDong .NoiDung {
+    padding: 25px;
+}
+
+.TheHoatDong .DanhMuc {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #c41e3a;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+
+.TheHoatDong .TieuDe {
+    font-size: 18px;
+    font-weight: 700;
+    color: #003d6b;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.TheHoatDong .MoTa {
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.TheHoatDong .NgayThang {
+    font-size: 13px;
+    color: #1e5a9e;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.TheHoatDong .NgayThang::before {
+    content: '📅';
+}
+
+/* ==================== KHỐI ĐỐI TÁC ==================== */
+.KhoiDoiTac {
+    padding: 80px 20px;
+    background: #f5f5f5;
+}
+
+.KhoiDoiTac .apd-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.KhoiDoiTac .TieuDeChinh {
+    text-align: center;
+}
+
+.KhoiDoiTac .TieuDePhu {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.DanhSachDoiTac {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 25px;
+}
+
+.TheDoiTac {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+    cursor: pointer;
+    min-height: 120px;
+}
+
+.TheDoiTac:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.TheDoiTac img {
+    max-width: 100%;
+    height: auto;
+    max-height: 70px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: filter 0.3s;
+}
+
+.TheDoiTac:hover img {
+    filter: grayscale(0%);
+}
+
+/* ==================== KHỐI THỐNG KÊ ==================== */
+.KhoiThongKe {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #003d6b 0%, #1e5a9e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.KhoiThongKe::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="rgba(255,255,255,0.03)" d="M0,160L48,144C96,128,192,96,288,106.7C384,117,480,171,576,181.3C672,192,768,160,864,138.7C960,117,1056,107,1152,112C1248,117,1344,139,1392,149.3L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+    background-size: cover;
+    background-position: bottom;
+}
+
+.KhoiThongKe .apd-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+.DanhSachThongKe {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.MucThongKe {
+    text-align: center;
+    color: white;
+}
+
+.MucThongKe .Icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    margin: 0 auto 20px;
+    transition: all 0.3s;
+}
+
+.MucThongKe:hover .Icon {
+    background: rgba(255,255,255,0.25);
+    transform: scale(1.1);
+}
+
+.MucThongKe .SoLieu {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.MucThongKe .NhanDe {
+    font-size: 16px;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+/* ==================== KHỐI VIDEO GIỚI THIỆU ==================== */
+.KhoiVideoGioiThieu {
+    padding: 80px 20px;
+    background: white;
+}
+
+.KhoiVideoGioiThieu .apd-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.KhoiVideoGioiThieu .TieuDeChinh {
+    text-align: center;
+}
+
+.KhoiVideoGioiThieu .TieuDePhu {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.NoiDungVideo {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.KhungVideo {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.KhungVideo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.KhungVideo .NutPlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: rgba(196, 30, 58, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.KhungVideo .NutPlay:hover {
+    background: rgba(196, 30, 58, 1);
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.ThongTinVideo h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #003d6b;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.ThongTinVideo p {
+    font-size: 15px;
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.ThongTinVideo .DacDiem {
+    list-style: none;
+    margin-top: 25px;
+}
+
+.ThongTinVideo .DacDiem li {
+    padding: 12px 0;
+    font-size: 15px;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ThongTinVideo .DacDiem li::before {
+    content: '✓';
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #c41e3a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* ==================== KHỐI LIÊN HỆ NHANH ==================== */
+.KhoiLienHeNhanh {
+    padding: 80px 20px;
+    background: #f5f5f5;
+}
+
+.KhoiLienHeNhanh .apd-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.NoiDungLienHe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.ThongTinLienHe h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #003d6b;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.ThongTinLienHe p {
+    font-size: 15px;
+    color: #6b7280;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.DanhSachLienHe {
+    list-style: none;
+}
+
+.DanhSachLienHe li {
+    padding: 15px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    font-size: 15px;
+    color: #374151;
+}
+
+.DanhSachLienHe li .Icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #c41e3a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 18px;
+}
+
+.DanhSachLienHe li strong {
+    display: block;
+    color: #003d6b;
+    margin-bottom: 3px;
+}
+
+.FormLienHe {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.FormLienHe h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #003d6b;
+    margin-bottom: 25px;
+}
+
+.NhomInput {
+    margin-bottom: 20px;
+}
+
+.NhomInput label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+.NhomInput input,
+.NhomInput textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.3s;
+}
+
+.NhomInput input:focus,
+.NhomInput textarea:focus {
+    outline: none;
+    border-color: #c41e3a;
+    box-shadow: 0 0 0 3px rgba(196, 30, 58, 0.1);
+}
+
+.NhomInput textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.FormLienHe button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #c41e3a 0%, #a01729 100%);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.FormLienHe button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(196, 30, 58, 0.4);
+}
+
+/* ==================== FOOTER ==================== */
+.FooterAPD {
+    background: #003d6b;
+    color: white;
+    padding: 60px 20px 30px;
+}
+
+.FooterAPD .apd-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.NoiDungFooter {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.CotFooter h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.CotFooter p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 15px;
+}
+
+.CotFooter ul {
+    list-style: none;
+}
+
+.CotFooter ul li {
+    margin-bottom: 12px;
+}
+
+.CotFooter ul li a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.CotFooter ul li a::before {
+    content: '▸';
+    color: #c41e3a;
+}
+
+.CotFooter ul li a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+.MangXaHoiFooter {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.MangXaHoiFooter a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.MangXaHoiFooter a:hover {
+    background: #c41e3a;
+    transform: translateY(-3px);
+}
+
+.BanQuyen {
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    font-size: 14px;
+    color: rgba(255,255,255,0.7);
+}
+
+/* ==================== RESPONSIVE HOẠT ĐỘNG & ĐỐI TÁC ==================== */
+@media (max-width: 1024px) {
+    .DanhSachHoatDong {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .DanhSachDoiTac {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .DanhSachThongKe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .NoiDungVideo {
+        grid-template-columns: 1fr;
+    }
+    
+    .NoiDungLienHe {
+        grid-template-columns: 1fr;
+    }
+    
+    .NoiDungFooter {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .DanhSachHoatDong {
+        grid-template-columns: 1fr;
+    }
+    
+    .DanhSachDoiTac {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .DanhSachThongKe {
+        grid-template-columns: 1fr;
+    }
+    
+    .NoiDungFooter {
+        grid-template-columns: 1fr;
+    }
+    
+    .MucThongKe .SoLieu {
+        font-size: 36px;
+    }
+}

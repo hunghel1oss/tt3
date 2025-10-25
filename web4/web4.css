@@ -1,0 +1,729 @@
+/* ==================== INCLUSIVETECH WEBSITE STYLES ==================== */
+
+/* === GLOBAL === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    overflow-x: hidden;
+    background: #ffffff;
+}
+
+/* ==================== HEADER ==================== */
+.HeaderGiaiThuong {
+    background: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.HeaderGiaiThuong .inclusive-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.Logo img {
+    height: 50px;
+}
+
+.MenuGiaiThuong {
+    display: flex;
+    gap: 10px;
+}
+
+.MenuGiaiThuong .LienKet {
+    padding: 10px 25px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s;
+    border-radius: 5px;
+}
+
+.MenuGiaiThuong .LienKet:hover {
+    background: #f5f5f5;
+    color: #c41e3a;
+}
+
+.NutNopDeCu {
+    background: #3b9dd8;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.NutNopDeCu:hover {
+    background: #2a8bc4;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(59, 157, 216, 0.4);
+}
+
+/* ==================== BANNER CHÍNH ==================== */
+.BannerChinh {
+    background: linear-gradient(135deg, #c41e3a 0%, #a01729 100%);
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+    min-height: 600px;
+}
+
+.BannerChinh::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+        linear-gradient(-45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.05) 75%),
+        linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.05) 75%);
+    background-size: 50px 50px;
+    opacity: 0.3;
+}
+
+.BannerChinh .inclusive-container {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.BannerChinh .NoiDung {
+    color: white;
+}
+
+.BannerChinh .TieuDe {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.BannerChinh .MoTa {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+    opacity: 0.95;
+}
+
+.BannerChinh .NutDieuHuong {
+    display: flex;
+    gap: 20px;
+}
+
+.NutTimHieuThem {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.NutTimHieuThem:hover {
+    background: white;
+    color: #c41e3a;
+    transform: translateY(-2px);
+}
+
+.HinhAnhLogo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.HinhAnhLogo img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    filter: drop-shadow(0 10px 30px rgba(0,0,0,0.3));
+    animation: float 3s ease-in-out infinite;
+}
+
+.HinhAnhLogo .TenChuongTrinh {
+    font-size: 48px;
+    font-weight: 700;
+    color: #003d6b;
+    margin-top: 20px;
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.5);
+}
+
+/* Wave decoration */
+.wave-pattern {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: white;
+    clip-path: ellipse(70% 100% at 100% 50%);
+    z-index: 1;
+}
+
+/* ==================== KHỐI MỤC TIÊU ==================== */
+.KhoiMucTieu {
+    padding: 80px 20px;
+    background: white;
+}
+
+.KhoiMucTieu .TieuDe {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    color: #f39c12;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.KhoiMucTieu .TieuDePhu {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    color: #16a085;
+    margin-bottom: 60px;
+}
+
+.NoiDungMucTieu {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.NoiDungMucTieu .HinhAnh {
+    position: relative;
+}
+
+.NoiDungMucTieu .HinhAnh img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+.NoiDungMucTieu .MoTa p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #4b5563;
+    margin-bottom: 30px;
+}
+
+/* ==================== ĐỐI TƯỢNG & HẠNG MỤC ==================== */
+.KhoiDoiTuongHangMuc {
+    padding: 80px 20px;
+    background: #f5f5f5;
+    position: relative;
+}
+
+.DoiTuongThamGia {
+    max-width: 1200px;
+    margin: 0 auto 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.DoiTuongThamGia .TieuDe {
+    font-size: 32px;
+    font-weight: 700;
+    color: #f39c12;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.DoiTuongThamGia .MoTa {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #4b5563;
+    margin-bottom: 25px;
+}
+
+.DoiTuongThamGia .DanhSach {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.DoiTuongThamGia .DanhSach li {
+    padding: 15px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.DoiTuongThamGia .DanhSach li::before {
+    content: '✓';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #3b9dd8;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 15px;
+}
+
+.HinhAnhDoiTuong {
+    position: relative;
+}
+
+.HinhAnhDoiTuong img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+/* === HẠNG MỤC ĐỀ CỬ === */
+.HangMucDeCu {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.HangMucDeCu .TieuDe {
+    font-size: 32px;
+    font-weight: 700;
+    color: #f39c12;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.HangMucDeCu .MoTa {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #4b5563;
+    text-align: center;
+    margin-bottom: 50px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.DanhSachHangMuc {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.HangMuc {
+    background: white;
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.HangMuc::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(to right, #c41e3a, #3b9dd8);
+}
+
+.HangMuc:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.HangMuc img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.HangMuc .TieuDeNho {
+    font-size: 18px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.HangMuc p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b7280;
+}
+
+/* ==================== TIÊU CHÍ & PHƯƠNG PHÁP ==================== */
+.KhoiTieuChiPhuongPhap {
+    padding: 80px 20px;
+    background: white;
+}
+
+.KhoiTieuChiPhuongPhap .TieuDe {
+    font-size: 32px;
+    font-weight: 700;
+    color: #f39c12;
+    text-align: center;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+.DanhSachTieuChi {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.TieuChi {
+    background: white;
+    border: 2px solid #f39c12;
+    border-radius: 30px;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    transition: all 0.3s;
+}
+
+.TieuChi:hover {
+    background: #f39c12;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.TieuChiRieng {
+    max-width: 500px;
+    margin: 0 auto 80px;
+    background: white;
+    border: 2px solid #f39c12;
+    border-radius: 30px;
+    padding: 15px 30px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* === PHƯƠNG PHÁP CHẤM ĐIỂM === */
+.PhuongPhapChamDiem {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.PhuongPhapChamDiem .TieuDe {
+    font-size: 28px;
+    font-weight: 700;
+    color: #f39c12;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.PhuongPhapChamDiem .MoTa {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #4b5563;
+    margin-bottom: 25px;
+}
+
+.PhuongPhapChamDiem .QuyTac {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.PhuongPhapChamDiem .QuyTac li {
+    padding: 15px 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+    display: flex;
+    align-items: flex-start;
+}
+
+.PhuongPhapChamDiem .QuyTac li::before {
+    content: '✓';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #3b9dd8;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+/* ==================== HƯỚNG DẪN NỘP ĐỀ CỬ ==================== */
+.KhoiHuongDanNopDeCu {
+    padding: 80px 20px;
+    background: #f5f5f5;
+}
+
+.KhoiHuongDanNopDeCu .TieuDe {
+    font-size: 32px;
+    font-weight: 700;
+    color: #f39c12;
+    text-align: center;
+    margin-bottom: 60px;
+    text-transform: uppercase;
+}
+
+.DanhSachBuoc {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.Buoc {
+    background: white;
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.Buoc:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.Buoc img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.Buoc .TieuDeNho {
+    font-size: 16px;
+    font-weight: 700;
+    color: #c41e3a;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.Buoc p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+/* ==================== FOOTER ==================== */
+.FooterGiaiThuong {
+    background: #c41e3a;
+    color: white;
+    padding: 60px 20px 30px;
+}
+
+.FooterGiaiThuong .inclusive-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr 2fr;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.CotLogo .TieuDe {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.CotLogo img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.CotLogo .TenChuongTrinh {
+    font-size: 32px;
+    font-weight: 700;
+    color: #003d6b;
+}
+
+.CotLienHe .TieuDe {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.CotLienHe p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.MangXaHoi {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.MangXaHoi .Icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+.MangXaHoi .Icon:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.CotDangKy .TieuDe {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.FormDangKy {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.FormDangKy input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+}
+
+.NutGui {
+    background: #f39c12;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+}
+
+.NutGui:hover {
+    background: #e67e22;
+    transform: translateY(-2px);
+}
+
+.BanQuyen {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.BanQuyen img {
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1200px) {
+    .BannerChinh .inclusive-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .BannerChinh .NutDieuHuong {
+        justify-content: center;
+    }
+    
+    .DanhSachHangMuc {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .DanhSachBuoc {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .NoiDungMucTieu,
+    .DoiTuongThamGia,
+    .PhuongPhapChamDiem {
+        grid-template-columns: 1fr;
+    }
+    
+    .FooterGiaiThuong .inclusive-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .HeaderGiaiThuong .inclusive-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .MenuGiaiThuong {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .BannerChinh .TieuDe {
+        font-size: 32px;
+    }
+    
+    .DanhSachHangMuc,
+    .DanhSachBuoc,
+    .DanhSachTieuChi {
+        grid-template-columns: 1fr;
+    }
+}
